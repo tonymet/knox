@@ -106,7 +106,7 @@ Finally, if you want a nice interface for putting a buffer or a string of data,
 use `Client#putBuffer()`:
 
 ```js
-var buffer = new Buffer('a string of data');
+var buffer = new Buffer.from('a string of data');
 var headers = {
   'Content-Type': 'text/plain'
 };

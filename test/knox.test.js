@@ -269,7 +269,7 @@ function runTestsForStyle(style, userFriendlyName) {
 
     describe('putBuffer()', function () {
       specify('the basic case', function (done) {
-        var buffer = new Buffer('a string of stuff');
+        var buffer = new Buffer.from('a string of stuff');
         var headers = { 'Content-Type': 'text/plain' };
 
         client.putBuffer(buffer, '/buffer.txt', headers, function (err, res) {
@@ -280,7 +280,7 @@ function runTestsForStyle(style, userFriendlyName) {
       });
 
       specify('with a lower-case "content-type" header', function (done) {
-        var buffer = new Buffer('a string of stuff');
+        var buffer = new Buffer.from('a string of stuff');
         var headers = { 'content-type': 'text/plain' };
 
         client.putBuffer(buffer, '/buffer2.txt', headers, function (err, res) {
@@ -297,7 +297,7 @@ function runTestsForStyle(style, userFriendlyName) {
       });
 
       specify('with spaces in the file name', function (done) {
-        var buffer = new Buffer('a string of stuff');
+        var buffer = new Buffer.from('a string of stuff');
         var headers = { 'Content-Type': 'text/plain' };
 
         client.putBuffer(buffer, '/buffer with spaces.txt', headers, function (err, res) {
@@ -308,7 +308,7 @@ function runTestsForStyle(style, userFriendlyName) {
       });
 
       specify('with pluses in the file name', function (done) {
-        var buffer = new Buffer('a string of stuff');
+        var buffer = new Buffer.from('a string of stuff');
         var headers = { 'Content-Type': 'text/plain' };
 
         client.putBuffer(buffer, '/buffer+with+pluses.txt', headers, function (err, res) {
@@ -319,7 +319,7 @@ function runTestsForStyle(style, userFriendlyName) {
       });
 
       specify('with ? in the file name', function (done) {
-        var buffer = new Buffer('a string of stuff');
+        var buffer = new Buffer.from('a string of stuff');
         var headers = { 'Content-Type': 'text/plain' };
 
         client.putBuffer(buffer, '/buffer?with?questions.txt', headers, function (err, res) {
